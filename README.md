@@ -84,8 +84,8 @@ Aqui estão as tecnologias, linguagens e ferramentas com as quais trabalho. Cliq
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Marceloexe&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub do Marcelo" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marceloexe&layout=compact&theme=radical" alt="Linguagens mais utilizadas" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=Marceloexe&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub do Marcelo" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Marceloexe&layout=compact&theme=radical" alt="Linguagens mais utilizadas" />
 </p>
 
 <p align="center">
